@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foodietechlab · Healthy &amp; Unique Air Fryer Recipes</title>
+<meta name="description" content="Air fryer recipes with exact weights and calories counted from USDA data. New recipes every month.">
+<meta property="og:title" content="Foodietechlab · Healthy &amp; Unique Air Fryer Recipes">
+<meta property="og:description" content="Air fryer recipes with exact weights and calories counted from USDA data. New recipes every month.">
+<meta property="og:image" content="https://images.pexels.com/photos/3727185/pexels-photo-3727185.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@foodietechlab">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/site.css">
+<link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+</head>
+<body >
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Foodietechlab home">
+      <span class="brand-mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5c2.3 3.3 5.5 5 5.5 10a5.5 5.5 0 0 1-11 0c0-2.7 1.6-4.4 2.7-5.4.5 1.6 1.6 2.7 2.8 2.7 0-2.6 0-4.6 0-7.3z"/></svg></span>
+      <span>Foodietechlab</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a class="link" href="index.html#library">Library</a>
+      <a class="link" href="index.html#how">How it works</a>
+      <a class="btn btn-solid btn-sm" href="https://x.com/foodietechlab/creator-subscriptions/subscribe" rel="noopener">Subscribe on X</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <h1>Healthy &amp; Unique Air Fryer Recipes</h1>
+      <p>Every recipe lists its ingredients by weight, with calories and protein worked out from USDA data. Some come with an oven or pan method for kitchens without an air fryer, and new recipes arrive every month.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-white" href="#library">See the recipes</a>
+        <a class="btn btn-line-white" href="https://x.com/foodietechlab/creator-subscriptions/subscribe" rel="noopener">Subscribe on X</a>
+      </div>
+    </div>
+    <div class="hero-grid" aria-hidden="true">
+      <div class="photo " style="background:#0B6390"><span class="ph" style="color:#FFFFFF">Lemon Garlic Salmon</span><img src="https://images.pexels.com/photos/19001608/pexels-photo-19001608.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Lemon Garlic Salmon" loading="lazy" onerror="this.remove()"></div><div class="photo " style="background:#F2B21B"><span class="ph" style="color:#231A00">Smoked Paprika Potato Wedges</span><img src="https://images.pexels.com/photos/3727185/pexels-photo-3727185.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Smoked Paprika Potato Wedges" loading="lazy" onerror="this.remove()"></div><div class="photo " style="background:#B8175A"><span class="ph" style="color:#FFFFFF">Crispy Cumin Chickpeas</span><img src="https://images.pexels.com/photos/6541648/pexels-photo-6541648.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Crispy Cumin Chickpeas" loading="lazy" onerror="this.remove()"></div><div class="photo " style="background:#D7301B"><span class="ph" style="color:#FFFFFF">Tandoori Chicken Thighs</span><img src="https://images.pexels.com/photos/9609832/pexels-photo-9609832.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Tandoori Chicken Thighs" loading="lazy" onerror="this.remove()"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="library">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>The Library</h2>
+      <p class="count" id="count" aria-live="polite">50 recipes</p>
+    </div>
+    <div class="filters">
+      <label class="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <span class="sr-only">Search recipes</span>
+        <input id="q" type="search" placeholder="Search by dish or ingredient" autocomplete="off">
+      </label>
+      <div class="tabs" role="group" aria-label="Filter by category">
+        <button class="tab" type="button" data-filter-cat="" aria-pressed="true">All</button>
+        <button class="tab" type="button" data-filter-cat="Sides" aria-pressed="false" style="--c:#F2B21B">Sides</button><button class="tab" type="button" data-filter-cat="Fish and Seafood" aria-pressed="false" style="--c:#0B6390">Fish and Seafood</button><button class="tab" type="button" data-filter-cat="Chicken" aria-pressed="false" style="--c:#D7301B">Chicken</button><button class="tab" type="button" data-filter-cat="Snacks" aria-pressed="false" style="--c:#B8175A">Snacks</button><button class="tab" type="button" data-filter-cat="Desserts" aria-pressed="false" style="--c:#5E3AA8">Desserts</button><button class="tab" type="button" data-filter-cat="Vegetarian" aria-pressed="false" style="--c:#0F7340">Vegetarian</button><button class="tab" type="button" data-filter-cat="Beef and Lamb" aria-pressed="false" style="--c:#7E1D1D">Beef and Lamb</button><button class="tab" type="button" data-filter-cat="Breakfast" aria-pressed="false" style="--c:#E8601C">Breakfast</button>
+        <button class="tab" type="button" id="altOnly" aria-pressed="false" style="--c:#F2B21B">No air fryer needed</button>
+      </div>
+    </div>
+    <div class="grid" id="grid">
+      <a class="card" href="dish/smoked-paprika-potato-wedges/index.html" data-cat="Sides" data-alt="yes" data-search="smoked paprika potato wedges sides vegan gluten free potatoes olive oil smoked paprika garlic powder salt black pepper">
+  <div class="photo " style="background:#F2B21B"><span class="ph" style="color:#231A00">Smoked Paprika Potato Wedges</span><img src="https://images.pexels.com/photos/3727185/pexels-photo-3727185.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Smoked Paprika Potato Wedges" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#7a5600">Sides · also without an air fryer</span>
+  <h3>Smoked Paprika Potato Wedges</h3>
+  <p>Keeping the skin on gives you the fibre and potassium most chips throw away, and one tablespoon of oil covers the whole batch. You still get the crunch you want from a wedge, with very little fat.</p>
+  <span class="meta"><b>259 kcal</b> · 5 g protein · 25 min</span>
+</a><a class="card" href="dish/lemon-garlic-salmon/index.html" data-cat="Fish and Seafood" data-alt="yes" data-search="lemon garlic salmon fish and seafood high protein gluten free salmon fillets olive oil lemon juice garlic fresh dill salt black pepper">
+  <div class="photo " style="background:#0B6390"><span class="ph" style="color:#FFFFFF">Lemon Garlic Salmon</span><img src="https://images.pexels.com/photos/19001608/pexels-photo-19001608.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Lemon Garlic Salmon" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#0B6390">Fish and Seafood · also without an air fryer</span>
+  <h3>Lemon Garlic Salmon</h3>
+  <p>Salmon is one of the easiest ways to get omega-3 fats onto your plate, and the protein keeps you full well past dinner. It&#39;s ten minutes in the basket, with no splattering pan to scrub.</p>
+  <span class="meta"><b>349 kcal</b> · 31 g protein · 15 min</span>
+</a><a class="card" href="dish/tandoori-chicken-thighs/index.html" data-cat="Chicken" data-alt="yes" data-search="tandoori chicken thighs chicken high protein gluten free boneless skinless chicken thighs plain nonfat greek yogurt lemon juice fresh ginger garlic chili powder ground cumin smoked paprika ground turmeric salt">
+  <div class="photo " style="background:#D7301B"><span class="ph" style="color:#FFFFFF">Tandoori Chicken Thighs</span><img src="https://images.pexels.com/photos/9609832/pexels-photo-9609832.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Tandoori Chicken Thighs" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#D7301B">Chicken · also without an air fryer</span>
+  <h3>Tandoori Chicken Thighs</h3>
+  <p>Thigh meat stays juicy, and the yogurt marinade does the tenderising without any butter or cream. You get a high-protein dinner with the smoky colour of a tandoor in about 20 minutes of cooking.</p>
+  <span class="meta"><b>237 kcal</b> · 37 g protein · 58 min</span>
+</a><a class="card" href="dish/crispy-cumin-chickpeas/index.html" data-cat="Snacks" data-alt="yes" data-search="crispy cumin chickpeas snacks vegan high fibre canned chickpeas olive oil ground cumin smoked paprika salt">
+  <div class="photo " style="background:#B8175A"><span class="ph" style="color:#FFFFFF">Crispy Cumin Chickpeas</span><img src="https://images.pexels.com/photos/6541648/pexels-photo-6541648.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Crispy Cumin Chickpeas" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#B8175A">Snacks · also without an air fryer</span>
+  <h3>Crispy Cumin Chickpeas</h3>
+  <p>Chickpeas give you plant protein and fibre in every handful, so this is a snack that keeps you going until the next meal. They crunch like crisps, with one teaspoon of oil for the whole tray.</p>
+  <span class="meta"><b>201 kcal</b> · 9 g protein · 20 min</span>
+</a><a class="card" href="dish/cinnamon-baked-apples/index.html" data-cat="Desserts" data-alt="no" data-search="cinnamon baked apples desserts vegetarian high fibre apples rolled oats honey ground cinnamon">
+  <div class="photo " style="background:#5E3AA8"><span class="ph" style="color:#FFFFFF">Cinnamon Baked Apples</span><img src="https://images.pexels.com/photos/17880798/pexels-photo-17880798.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Cinnamon Baked Apples" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#5E3AA8">Desserts</span>
+  <h3>Cinnamon Baked Apples</h3>
+  <p>The apples keep their skin, so you keep the fibre too, and most of the sweetness comes from the fruit itself. It tastes like apple pie filling, with two teaspoons of honey shared between two people.</p>
+  <span class="meta"><b>157 kcal</b> · 2 g protein · 17 min</span>
+</a><a class="card" href="dish/crispy-soy-garlic-tofu/index.html" data-cat="Vegetarian" data-alt="no" data-search="crispy soy garlic tofu vegetarian vegan high protein firm tofu soy sauce cornstarch olive oil garlic powder">
+  <div class="photo " style="background:#0F7340"><span class="ph" style="color:#FFFFFF">Crispy Soy Garlic Tofu</span><img src="https://images.pexels.com/photos/6811335/pexels-photo-6811335.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Crispy Soy Garlic Tofu" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#0F7340">Vegetarian</span>
+  <h3>Crispy Soy Garlic Tofu</h3>
+  <p>Firm tofu gives you complete plant protein and a good dose of calcium, and pressing it first is what makes the outside actually crackle. Toss it into rice bowls, or eat it straight from the basket.</p>
+  <span class="meta"><b>330 kcal</b> · 35 g protein · 30 min</span>
+</a><a class="card" href="dish/lemon-pepper-chicken-breast/index.html" data-cat="Chicken" data-alt="no" data-search="lemon pepper chicken breast chicken high protein gluten free boneless skinless chicken breasts olive oil lemon juice grated lemon zest coarse black pepper garlic powder salt">
+  <div class="photo " style="background:#D7301B"><span class="ph" style="color:#FFFFFF">Lemon Pepper Chicken Breast</span><img src="https://live.staticflickr.com/2269/2122160738_053b3a2ec3_b.jpg" alt="Lemon Pepper Chicken Breast" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#D7301B">Chicken</span>
+  <h3>Lemon Pepper Chicken Breast</h3>
+  <p>Chicken breast is about as lean as protein gets, and cooking it hot and fast in the basket keeps it juicy instead of dry. Lemon and cracked pepper do all the work, so there&#39;s no heavy sauce to count.</p>
+  <span class="meta"><b>267 kcal</b> · 45 g protein · 21 min</span>
+</a><a class="card" href="dish/chicken-shawarma-bites/index.html" data-cat="Chicken" data-alt="no" data-search="chicken shawarma bites chicken high protein gluten free boneless skinless chicken thighs plain nonfat greek yogurt lemon juice garlic ground cumin smoked paprika ground turmeric ground cinnamon salt">
+  <div class="photo " style="background:#D7301B"><span class="ph" style="color:#FFFFFF">Chicken Shawarma Bites</span><img src="https://live.staticflickr.com/3766/9033974505_9d7b313041_b.jpg" alt="Chicken Shawarma Bites" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#D7301B">Chicken</span>
+  <h3>Chicken Shawarma Bites</h3>
+  <p>Warm spices like cumin and turmeric bring big flavour without adding a single calorie of fat, and the yogurt marinade keeps every bite tender. Pile them into salad or a wrap for a filling lunch.</p>
+  <span class="meta"><b>226 kcal</b> · 35 g protein · 49 min</span>
+</a><a class="card" href="dish/peri-peri-chicken-drumsticks/index.html" data-cat="Chicken" data-alt="yes" data-search="peri peri chicken drumsticks chicken high protein gluten free skinless chicken drumsticks olive oil lemon juice garlic smoked paprika chili powder cayenne pepper dried oregano salt">
+  <div class="photo " style="background:#D7301B"><span class="ph" style="color:#FFFFFF">Peri Peri Chicken Drumsticks</span><img src="https://live.staticflickr.com/5201/5338164338_08a028c217_b.jpg" alt="Peri Peri Chicken Drumsticks" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#D7301B">Chicken · also without an air fryer</span>
+  <h3>Peri Peri Chicken Drumsticks</h3>
+  <p>Taking the skin off the drumsticks cuts most of the fat while the meat stays rich and juicy. The chilli and lemon rub gives you real heat for hardly any calories.</p>
+  <span class="meta"><b>275 kcal</b> · 40 g protein · 34 min</span>
+</a><a class="card" href="dish/honey-soy-chicken-wings/index.html" data-cat="Chicken" data-alt="no" data-search="honey soy chicken wings chicken high protein chicken wings soy sauce honey garlic fresh ginger sesame seeds">
+  <div class="photo " style="background:#D7301B"><span class="ph" style="color:#FFFFFF">Honey Soy Chicken Wings</span><img src="https://live.staticflickr.com/5537/14459874356_974b764d0a_b.jpg" alt="Honey Soy Chicken Wings" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#D7301B">Chicken</span>
+  <h3>Honey Soy Chicken Wings</h3>
+  <p>The basket lets the fat render out of the wings and drip away, so you get crisp skin without a fryer full of oil. A light honey and soy glaze goes on at the end, which keeps the sugar to one tablespoon for the batch.</p>
+  <span class="meta"><b>482 kcal</b> · 42 g protein · 29 min</span>
+</a><a class="card" href="dish/crispy-chicken-tenders/index.html" data-cat="Chicken" data-alt="yes" data-search="crispy chicken tenders chicken high protein boneless skinless chicken breasts egg dry breadcrumbs grated parmesan smoked paprika garlic powder salt olive oil">
+  <div class="photo " style="background:#D7301B"><span class="ph" style="color:#FFFFFF">Crispy Chicken Tenders</span><img src="https://live.staticflickr.com/3067/3060369629_f24c6319ed_b.jpg" alt="Crispy Chicken Tenders" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#D7301B">Chicken · also without an air fryer</span>
+  <h3>Crispy Chicken Tenders</h3>
+  <p>These have the crunch of takeaway tenders with a light crumb coat and a spray of oil instead of a deep fryer. Lean breast meat underneath means a proper protein hit that kids and adults both reach for.</p>
+  <span class="meta"><b>326 kcal</b> · 43 g protein · 22 min</span>
+</a><a class="card" href="dish/chicken-fajita-strips/index.html" data-cat="Chicken" data-alt="no" data-search="chicken fajita strips chicken high protein gluten free boneless skinless chicken breasts red bell peppers onion olive oil lime juice chili powder ground cumin smoked paprika salt">
+  <div class="photo " style="background:#D7301B"><span class="ph" style="color:#FFFFFF">Chicken Fajita Strips</span><img src="https://live.staticflickr.com/4015/4589449172_eb046a7f2a_b.jpg" alt="Chicken Fajita Strips" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#D7301B">Chicken</span>
+  <h3>Chicken Fajita Strips</h3>
+  <p>Peppers and onions cook down sweet and smoky right alongside the chicken, which puts a good handful of vegetables in every serving. Wrap it, or pile it over rice or salad if you&#39;re skipping tortillas.</p>
+  <span class="meta"><b>255 kcal</b> · 35 g protein · 24 min</span>
+</a><a class="card" href="dish/garlic-herb-chicken-thighs/index.html" data-cat="Chicken" data-alt="no" data-search="garlic herb chicken thighs chicken high protein gluten free boneless skinless chicken thighs olive oil garlic dried rosemary dried thyme lemon juice salt black pepper">
+  <div class="photo " style="background:#D7301B"><span class="ph" style="color:#FFFFFF">Garlic Herb Chicken Thighs</span><img src="https://live.staticflickr.com/5220/5489229786_dec0d4d48e_b.jpg" alt="Garlic Herb Chicken Thighs" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#D7301B">Chicken</span>
+  <h3>Garlic Herb Chicken Thighs</h3>
+  <p>Thighs stay forgiving and juicy even if you cook them a minute too long, which makes them the easiest weeknight protein. Dried rosemary and thyme bring the flavour, so a teaspoon of oil is plenty.</p>
+  <span class="meta"><b>225 kcal</b> · 33 g protein · 23 min</span>
+</a><a class="card" href="dish/chicken-satay-skewers/index.html" data-cat="Chicken" data-alt="no" data-search="chicken satay skewers chicken high protein boneless skinless chicken thighs smooth peanut butter soy sauce lime juice honey curry powder garlic">
+  <div class="photo " style="background:#D7301B"><span class="ph" style="color:#FFFFFF">Chicken Satay Skewers</span><img src="https://live.staticflickr.com/3338/3579349613_d1e949e021_b.jpg" alt="Chicken Satay Skewers" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#D7301B">Chicken</span>
+  <h3>Chicken Satay Skewers</h3>
+  <p>A spoon of peanut butter goes a long way here, adding healthy fats and that nutty satay taste without a heavy coconut sauce. Lean thigh meat on short skewers cooks in about 12 minutes.</p>
+  <span class="meta"><b>282 kcal</b> · 36 g protein · 47 min</span>
+</a><a class="card" href="dish/lamb-kofta/index.html" data-cat="Beef and Lamb" data-alt="no" data-search="spiced lamb kofta beef and lamb high protein gluten free minced lamb onion fresh parsley garlic ground cumin ground cinnamon smoked paprika salt">
+  <div class="photo " style="background:#7E1D1D"><span class="ph" style="color:#FFFFFF">Spiced Lamb Kofta</span><img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Herd_Butchery_Spiced_Lamb_Meatballs_Preparation.jpeg" alt="Spiced Lamb Kofta" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#7E1D1D">Beef and Lamb</span>
+  <h3>Spiced Lamb Kofta</h3>
+  <p>Cooking kofta in the basket lets a good share of the lamb fat drip away instead of sitting in the pan. Onion, parsley and spices stretch the meat, so 400 grams feeds three with iron-rich protein.</p>
+  <span class="meta"><b>393 kcal</b> · 23 g protein · 27 min</span>
+</a><a class="card" href="dish/cajun-shrimp/index.html" data-cat="Fish and Seafood" data-alt="no" data-search="cajun shrimp fish and seafood high protein gluten free raw peeled shrimp olive oil smoked paprika garlic powder onion powder dried thyme cayenne pepper salt lemon juice">
+  <div class="photo " style="background:#0B6390"><span class="ph" style="color:#FFFFFF">Cajun Shrimp</span><img src="https://live.staticflickr.com/5293/5459188914_9802876cc1_b.jpg" alt="Cajun Shrimp" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#0B6390">Fish and Seafood</span>
+  <h3>Cajun Shrimp</h3>
+  <p>Shrimp is almost pure lean protein, and it cooks in the time it takes to make a salad. The Cajun-style rub brings smoke and heat from spices alone, with just a teaspoon of oil.</p>
+  <span class="meta"><b>201 kcal</b> · 41 g protein · 12 min</span>
+</a><a class="card" href="dish/herb-crusted-cod/index.html" data-cat="Fish and Seafood" data-alt="yes" data-search="herb crusted cod fish and seafood high protein cod fillets dry breadcrumbs fresh parsley grated lemon zest olive oil garlic powder salt">
+  <div class="photo " style="background:#0B6390"><span class="ph" style="color:#FFFFFF">Herb Crusted Cod</span><img src="https://live.staticflickr.com/39/78098636_1def91327c_b.jpg" alt="Herb Crusted Cod" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#0B6390">Fish and Seafood · also without an air fryer</span>
+  <h3>Herb Crusted Cod</h3>
+  <p>Cod is lean, mild white fish that&#39;s very low in fat, and a crisp parsley crust makes it feel like a treat. You get the crunch of fried fish with one teaspoon of oil.</p>
+  <span class="meta"><b>201 kcal</b> · 29 g protein · 20 min</span>
+</a><a class="card" href="dish/teriyaki-salmon-bites/index.html" data-cat="Fish and Seafood" data-alt="no" data-search="teriyaki salmon bites fish and seafood high protein skinless salmon fillets soy sauce honey fresh ginger garlic sesame seeds spring onions">
+  <div class="photo " style="background:#0B6390"><span class="ph" style="color:#FFFFFF">Teriyaki Salmon Bites</span><img src="https://live.staticflickr.com/3095/2370676642_bfd01cb77e_b.jpg" alt="Teriyaki Salmon Bites" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#0B6390">Fish and Seafood</span>
+  <h3>Teriyaki Salmon Bites</h3>
+  <p>Cutting salmon into bites gives you more crisp edges and a quicker cook, with all the omega-3 fats intact. A homemade glaze uses one tablespoon of honey for the whole dish, far less than bottled teriyaki.</p>
+  <span class="meta"><b>367 kcal</b> · 32 g protein · 18 min</span>
+</a><a class="card" href="dish/tuna-patties/index.html" data-cat="Fish and Seafood" data-alt="no" data-search="tuna patties fish and seafood high protein canned tuna in water egg dry breadcrumbs spring onions fresh parsley lemon juice black pepper olive oil">
+  <div class="photo " style="background:#0B6390"><span class="ph" style="color:#FFFFFF">Tuna Patties</span><img src="https://live.staticflickr.com/2785/4350720962_90159471e6_b.jpg" alt="Tuna Patties" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#0B6390">Fish and Seafood</span>
+  <h3>Tuna Patties</h3>
+  <p>Two cans of tuna turn into six golden patties packed with lean protein, for very little money. They hold together with one egg and a few breadcrumbs, with no frying at all.</p>
+  <span class="meta"><b>176 kcal</b> · 22 g protein · 20 min</span>
+</a><a class="card" href="dish/garlic-butter-scallops/index.html" data-cat="Fish and Seafood" data-alt="no" data-search="garlic butter scallops fish and seafood high protein gluten free large scallops butter garlic lemon juice fresh parsley salt">
+  <div class="photo " style="background:#0B6390"><span class="ph" style="color:#FFFFFF">Garlic Butter Scallops</span><img src="https://live.staticflickr.com/1058/923679925_aa9d051465_b.jpg" alt="Garlic Butter Scallops" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#0B6390">Fish and Seafood</span>
+  <h3>Garlic Butter Scallops</h3>
+  <p>Scallops are rich in protein and very low in fat, so a little garlic butter is all they need. They feel restaurant-level, yet they cook in under eight minutes.</p>
+  <span class="meta"><b>161 kcal</b> · 18 g protein · 12 min</span>
+</a><a class="card" href="dish/chili-lime-fish-tacos/index.html" data-cat="Fish and Seafood" data-alt="no" data-search="chili lime fish tacos fish and seafood high protein tilapia fillets olive oil chili powder ground cumin lime juice salt small corn tortillas shredded cabbage fresh coriander">
+  <div class="photo " style="background:#0B6390"><span class="ph" style="color:#FFFFFF">Chili Lime Fish Tacos</span><img src="https://live.staticflickr.com/7432/9641664708_9ee3c3233d_b.jpg" alt="Chili Lime Fish Tacos" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#0B6390">Fish and Seafood</span>
+  <h3>Chili Lime Fish Tacos</h3>
+  <p>Tilapia is lean, gentle on the budget and takes on bold flavour fast. Crunchy cabbage and corn tortillas keep this light enough for a weeknight while still feeling like taco night.</p>
+  <span class="meta"><b>273 kcal</b> · 31 g protein · 19 min</span>
+</a><a class="card" href="dish/spiced-cauliflower-steaks/index.html" data-cat="Vegetarian" data-alt="no" data-search="spiced cauliflower steaks vegetarian vegan gluten free cauliflower olive oil ground turmeric ground cumin garlic powder salt lemon juice">
+  <div class="photo " style="background:#0F7340"><span class="ph" style="color:#FFFFFF">Spiced Cauliflower Steaks</span><img src="https://live.staticflickr.com/44/140849853_9a8321ad11_b.jpg" alt="Spiced Cauliflower Steaks" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#0F7340">Vegetarian</span>
+  <h3>Spiced Cauliflower Steaks</h3>
+  <p>Cauliflower is loaded with fibre and vitamin C, and thick slices roast into something that feels like a real main course. Turmeric and cumin give it a golden crust for around 125 calories a plate.</p>
+  <span class="meta"><b>125 kcal</b> · 6 g protein · 21 min</span>
+</a><a class="card" href="dish/quinoa-stuffed-peppers/index.html" data-cat="Vegetarian" data-alt="no" data-search="quinoa stuffed peppers vegetarian vegetarian high fibre red bell peppers quinoa canned black beans sweetcorn canned chopped tomatoes ground cumin chili powder grated cheddar salt">
+  <div class="photo " style="background:#0F7340"><span class="ph" style="color:#FFFFFF">Quinoa Stuffed Peppers</span><img src="https://live.staticflickr.com/7040/6833110588_6bb1f4426d_b.jpg" alt="Quinoa Stuffed Peppers" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#0F7340">Vegetarian</span>
+  <h3>Quinoa Stuffed Peppers</h3>
+  <p>Quinoa and black beans together give these peppers plant protein and plenty of fibre, so one pepper is a meal. A little cheddar on top melts and browns in the basket.</p>
+  <span class="meta"><b>240 kcal</b> · 11 g protein · 30 min</span>
+</a><a class="card" href="dish/crispy-falafel/index.html" data-cat="Vegetarian" data-alt="yes" data-search="crispy falafel vegetarian vegan high fibre canned chickpeas onion fresh parsley fresh coriander garlic ground cumin plain flour salt olive oil">
+  <div class="photo " style="background:#0F7340"><span class="ph" style="color:#FFFFFF">Crispy Falafel</span><img src="https://live.staticflickr.com/3007/2633499266_083ef4d7e0_b.jpg" alt="Crispy Falafel" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#0F7340">Vegetarian · also without an air fryer</span>
+  <h3>Crispy Falafel</h3>
+  <p>Chickpeas, onion and a big handful of herbs make falafel rich in fibre and plant protein. Brushed with a teaspoon of oil, they crisp up without a pot of hot oil anywhere near the stove.</p>
+  <span class="meta"><b>165 kcal</b> · 7 g protein · 34 min</span>
+</a><a class="card" href="dish/eggplant-parmesan-rounds/index.html" data-cat="Vegetarian" data-alt="no" data-search="eggplant parmesan rounds vegetarian vegetarian aubergine (eggplant) egg dry breadcrumbs grated parmesan tomato sauce part-skim mozzarella dried oregano olive oil">
+  <div class="photo " style="background:#0F7340"><span class="ph" style="color:#FFFFFF">Eggplant Parmesan Rounds</span><img src="https://live.staticflickr.com/3120/2865434046_4c5033de9b_b.jpg" alt="Eggplant Parmesan Rounds" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#0F7340">Vegetarian</span>
+  <h3>Eggplant Parmesan Rounds</h3>
+  <p>Classic aubergine parmesan soaks up a lot of frying oil, while this version crumbs the slices and crisps them with almost none. You keep the fibre-rich aubergine and the melty cheese at a fraction of the fat.</p>
+  <span class="meta"><b>228 kcal</b> · 13 g protein · 29 min</span>
+</a><a class="card" href="dish/black-bean-burgers/index.html" data-cat="Vegetarian" data-alt="no" data-search="black bean burgers vegetarian vegetarian high fibre canned black beans rolled oats egg onion ground cumin smoked paprika garlic powder salt">
+  <div class="photo " style="background:#0F7340"><span class="ph" style="color:#FFFFFF">Black Bean Burgers</span><img src="https://live.staticflickr.com/2607/4228116293_61bf2426e2_b.jpg" alt="Black Bean Burgers" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#0F7340">Vegetarian</span>
+  <h3>Black Bean Burgers</h3>
+  <p>Black beans and oats give these burgers a serious amount of fibre, which keeps you full for hours. They brown on the outside and stay soft inside, with none of the fat of a beef patty.</p>
+  <span class="meta"><b>180 kcal</b> · 11 g protein · 27 min</span>
+</a><a class="card" href="dish/stuffed-portobello-mushrooms/index.html" data-cat="Vegetarian" data-alt="no" data-search="stuffed portobello mushrooms vegetarian vegetarian gluten free large portobello mushrooms baby spinach garlic part-skim mozzarella grated parmesan olive oil salt black pepper">
+  <div class="photo " style="background:#0F7340"><span class="ph" style="color:#FFFFFF">Stuffed Portobello Mushrooms</span><img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Stuffed_Portobello_Mushroom_-_Food_for_Friends_2026-03-09.jpg" alt="Stuffed Portobello Mushrooms" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#0F7340">Vegetarian</span>
+  <h3>Stuffed Portobello Mushrooms</h3>
+  <p>Portobellos are meaty, very low in calories and a good source of B vitamins. Filled with spinach, garlic and a little mozzarella, two of them make a satisfying dinner.</p>
+  <span class="meta"><b>161 kcal</b> · 13 g protein · 20 min</span>
+</a><a class="card" href="dish/zucchini-pizza-boats/index.html" data-cat="Vegetarian" data-alt="no" data-search="zucchini pizza boats vegetarian vegetarian gluten free courgettes (zucchini) tomato sauce part-skim mozzarella cherry tomatoes dried oregano fresh basil">
+  <div class="photo " style="background:#0F7340"><span class="ph" style="color:#FFFFFF">Zucchini Pizza Boats</span><img src="https://live.staticflickr.com/3241/5697759851_f9f60ef14c_b.jpg" alt="Zucchini Pizza Boats" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#0F7340">Vegetarian</span>
+  <h3>Zucchini Pizza Boats</h3>
+  <p>These give you all the pizza flavour on a courgette base, which keeps them low in carbs and high in vegetables. Cherry tomatoes and basil make them taste like summer at any time of year.</p>
+  <span class="meta"><b>127 kcal</b> · 11 g protein · 20 min</span>
+</a><a class="card" href="dish/garlic-parmesan-broccoli/index.html" data-cat="Sides" data-alt="no" data-search="garlic parmesan broccoli sides vegetarian gluten free broccoli olive oil garlic grated parmesan salt lemon juice">
+  <div class="photo " style="background:#F2B21B"><span class="ph" style="color:#231A00">Garlic Parmesan Broccoli</span><img src="https://live.staticflickr.com/7180/6921914001_27527d1a58_b.jpg" alt="Garlic Parmesan Broccoli" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#7a5600">Sides</span>
+  <h3>Garlic Parmesan Broccoli</h3>
+  <p>Broccoli is one of the most nutrient-dense vegetables you can buy, and roasting it brings out a nutty sweetness people actually enjoy. A spoon of parmesan crisps on the edges and wins over the doubters.</p>
+  <span class="meta"><b>126 kcal</b> · 7 g protein · 13 min</span>
+</a><a class="card" href="dish/sweet-potato-fries/index.html" data-cat="Sides" data-alt="yes" data-search="sweet potato fries sides vegan gluten free sweet potatoes cornstarch olive oil smoked paprika salt">
+  <div class="photo " style="background:#F2B21B"><span class="ph" style="color:#231A00">Sweet Potato Fries</span><img src="https://live.staticflickr.com/54/115597236_96e174d0de.jpg" alt="Sweet Potato Fries" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#7a5600">Sides · also without an air fryer</span>
+  <h3>Sweet Potato Fries</h3>
+  <p>Sweet potatoes bring vitamin A and fibre, and a light dusting of cornstarch is the trick that makes them crisp. They use one tablespoon of oil for two people, against the cupfuls a fryer soaks up.</p>
+  <span class="meta"><b>293 kcal</b> · 4 g protein · 26 min</span>
+</a><a class="card" href="dish/honey-balsamic-brussels-sprouts/index.html" data-cat="Sides" data-alt="no" data-search="honey balsamic brussels sprouts sides vegetarian gluten free brussels sprouts olive oil balsamic vinegar honey salt">
+  <div class="photo " style="background:#F2B21B"><span class="ph" style="color:#231A00">Honey Balsamic Brussels Sprouts</span><img src="https://live.staticflickr.com/12/68860610_f91e20465b_b.jpg" alt="Honey Balsamic Brussels Sprouts" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#7a5600">Sides</span>
+  <h3>Honey Balsamic Brussels Sprouts</h3>
+  <p>Brussels sprouts are packed with vitamin C and K, and the basket turns their outer leaves into crispy flakes. A teaspoon of honey with balsamic takes the bitterness away for even the fussiest eaters.</p>
+  <span class="meta"><b>103 kcal</b> · 5 g protein · 19 min</span>
+</a><a class="card" href="dish/chili-lime-corn/index.html" data-cat="Sides" data-alt="no" data-search="chili lime corn on the cob sides vegetarian gluten free corn on the cob butter chili powder lime juice grated lime zest salt">
+  <div class="photo " style="background:#F2B21B"><span class="ph" style="color:#231A00">Chili Lime Corn on the Cob</span><img src="https://live.staticflickr.com/7429/9574734330_fc9def3133_b.jpg" alt="Chili Lime Corn on the Cob" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#7a5600">Sides</span>
+  <h3>Chili Lime Corn on the Cob</h3>
+  <p>Corn is a wholegrain, so you get fibre along with that sweet crunch. Chilli, lime and a small knob of butter make it taste like street food at a fraction of the usual butter.</p>
+  <span class="meta"><b>105 kcal</b> · 3 g protein · 17 min</span>
+</a><a class="card" href="dish/cumin-honey-carrots/index.html" data-cat="Sides" data-alt="no" data-search="cumin honey carrots sides vegetarian gluten free carrots olive oil honey ground cumin salt fresh parsley">
+  <div class="photo " style="background:#F2B21B"><span class="ph" style="color:#231A00">Cumin Honey Carrots</span><img src="https://live.staticflickr.com/3/6517997_85f0a80a1a.jpg" alt="Cumin Honey Carrots" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#7a5600">Sides</span>
+  <h3>Cumin Honey Carrots</h3>
+  <p>Carrots are rich in beta-carotene, and the high heat caramelises their natural sugar so they need very little extra. Cumin keeps them savoury, so they sit happily next to any main.</p>
+  <span class="meta"><b>98 kcal</b> · 2 g protein · 20 min</span>
+</a><a class="card" href="dish/lemon-garlic-green-beans/index.html" data-cat="Sides" data-alt="no" data-search="lemon garlic green beans sides vegan gluten free green beans olive oil garlic lemon juice grated lemon zest salt">
+  <div class="photo " style="background:#F2B21B"><span class="ph" style="color:#231A00">Lemon Garlic Green Beans</span><img src="https://live.staticflickr.com/5007/5351815551_73da96c7f8_b.jpg" alt="Lemon Garlic Green Beans" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#7a5600">Sides</span>
+  <h3>Lemon Garlic Green Beans</h3>
+  <p>Green beans are high in fibre and very low in calories, so you can pile them high without thinking twice. Ten minutes in the basket blisters them in the way a hot wok does.</p>
+  <span class="meta"><b>74 kcal</b> · 3 g protein · 14 min</span>
+</a><a class="card" href="dish/sea-salt-kale-chips/index.html" data-cat="Snacks" data-alt="no" data-search="sea salt kale chips snacks vegan gluten free kale olive oil sea salt smoked paprika">
+  <div class="photo " style="background:#B8175A"><span class="ph" style="color:#FFFFFF">Sea Salt Kale Chips</span><img src="https://live.staticflickr.com/2590/4277831147_d6a33f04a5_b.jpg" alt="Sea Salt Kale Chips" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#B8175A">Snacks</span>
+  <h3>Sea Salt Kale Chips</h3>
+  <p>Kale gives you vitamins A, C and K in a snack that crunches like a crisp. A whole bag of leaves needs only one teaspoon of oil, and the bowl is gone in minutes.</p>
+  <span class="meta"><b>57 kcal</b> · 3 g protein · 11 min</span>
+</a><a class="card" href="dish/smoky-roasted-almonds/index.html" data-cat="Snacks" data-alt="no" data-search="smoky roasted almonds snacks vegan gluten free raw almonds olive oil smoked paprika salt">
+  <div class="photo " style="background:#B8175A"><span class="ph" style="color:#FFFFFF">Smoky Roasted Almonds</span><img src="https://live.staticflickr.com/3051/2865468684_23aed377bd_b.jpg" alt="Smoky Roasted Almonds" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#B8175A">Snacks</span>
+  <h3>Smoky Roasted Almonds</h3>
+  <p>Almonds bring healthy fats, vitamin E and protein, which makes a small handful a snack that lasts. Toasting them deepens the flavour so much that a pinch of smoked paprika is all they need.</p>
+  <span class="meta"><b>178 kcal</b> · 6 g protein · 10 min</span>
+</a><a class="card" href="dish/parmesan-zucchini-chips/index.html" data-cat="Snacks" data-alt="no" data-search="parmesan zucchini chips snacks vegetarian courgettes (zucchini) egg dry breadcrumbs grated parmesan garlic powder olive oil">
+  <div class="photo " style="background:#B8175A"><span class="ph" style="color:#FFFFFF">Parmesan Zucchini Chips</span><img src="https://live.staticflickr.com/2537/4165412023_52d049e228_b.jpg" alt="Parmesan Zucchini Chips" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#B8175A">Snacks</span>
+  <h3>Parmesan Zucchini Chips</h3>
+  <p>Courgette rounds in a parmesan crumb give you the crunch of a chip with a vegetable at the centre. They&#39;re light enough to eat by the handful before dinner.</p>
+  <span class="meta"><b>142 kcal</b> · 7 g protein · 20 min</span>
+</a><a class="card" href="dish/cinnamon-apple-chips/index.html" data-cat="Snacks" data-alt="no" data-search="cinnamon apple chips snacks vegan gluten free apples ground cinnamon">
+  <div class="photo " style="background:#B8175A"><span class="ph" style="color:#FFFFFF">Cinnamon Apple Chips</span><img src="https://live.staticflickr.com/3481/4043682645_ae5ac37cbe_b.jpg" alt="Cinnamon Apple Chips" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#B8175A">Snacks</span>
+  <h3>Cinnamon Apple Chips</h3>
+  <p>With nothing added but cinnamon, these are just apples, so you keep the fibre with no added sugar. Low heat turns thin slices into sweet, crisp chips that kids love.</p>
+  <span class="meta"><b>96 kcal</b> · 0 g protein · 26 min</span>
+</a><a class="card" href="dish/oregano-pita-chips/index.html" data-cat="Snacks" data-alt="no" data-search="oregano pita chips snacks vegan wholewheat pita breads olive oil dried oregano salt">
+  <div class="photo " style="background:#B8175A"><span class="ph" style="color:#FFFFFF">Oregano Pita Chips</span><img src="https://live.staticflickr.com/5026/5677026875_0b57b28f66_b.jpg" alt="Oregano Pita Chips" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#B8175A">Snacks</span>
+  <h3>Oregano Pita Chips</h3>
+  <p>Wholewheat pita gives these chips real fibre, and one teaspoon of oil covers the batch. They&#39;re made for hummus and taste far fresher than shop-bought bags.</p>
+  <span class="meta"><b>189 kcal</b> · 6 g protein · 11 min</span>
+</a><a class="card" href="dish/chili-garlic-edamame/index.html" data-cat="Snacks" data-alt="no" data-search="chili garlic edamame snacks vegan high protein frozen shelled edamame olive oil garlic powder chili flakes salt">
+  <div class="photo " style="background:#B8175A"><span class="ph" style="color:#FFFFFF">Chili Garlic Edamame</span><img src="https://live.staticflickr.com/3636/3358354183_46f01a2b1e_b.jpg" alt="Chili Garlic Edamame" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#B8175A">Snacks</span>
+  <h3>Chili Garlic Edamame</h3>
+  <p>Edamame is one of the few plant foods with complete protein, plus a solid amount of fibre. A quick roast with chilli and garlic turns frozen pods into a snack you&#39;ll eat with your fingers.</p>
+  <span class="meta"><b>160 kcal</b> · 14 g protein · 12 min</span>
+</a><a class="card" href="dish/spinach-mushroom-egg-cups/index.html" data-cat="Breakfast" data-alt="no" data-search="spinach mushroom egg cups breakfast vegetarian high protein gluten free eggs baby spinach mushrooms feta black pepper olive oil">
+  <div class="photo " style="background:#E8601C"><span class="ph" style="color:#FFFFFF">Spinach Mushroom Egg Cups</span><img src="https://live.staticflickr.com/4033/4655230212_4d65b10df4_b.jpg" alt="Spinach Mushroom Egg Cups" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#E8601C">Breakfast</span>
+  <h3>Spinach Mushroom Egg Cups</h3>
+  <p>Eggs give you complete protein to start the day, and the spinach and mushrooms add volume without many calories. Make a batch on Sunday and breakfast is sorted for the next three days.</p>
+  <span class="meta"><b>197 kcal</b> · 16 g protein · 22 min</span>
+</a><a class="card" href="dish/banana-oat-breakfast-cookies/index.html" data-cat="Breakfast" data-alt="no" data-search="banana oat breakfast cookies breakfast vegetarian high fibre ripe bananas rolled oats smooth peanut butter ground cinnamon vanilla extract">
+  <div class="photo " style="background:#E8601C"><span class="ph" style="color:#FFFFFF">Banana Oat Breakfast Cookies</span><img src="https://live.staticflickr.com/5556/15089588110_a835bf4ea6_b.jpg" alt="Banana Oat Breakfast Cookies" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#E8601C">Breakfast</span>
+  <h3>Banana Oat Breakfast Cookies</h3>
+  <p>Ripe banana does the sweetening, so these cookies have no added sugar and plenty of slow-release oats. A spoon of peanut butter adds protein that carries you through to lunch.</p>
+  <span class="meta"><b>219 kcal</b> · 6 g protein · 19 min</span>
+</a><a class="card" href="dish/cinnamon-french-toast-sticks/index.html" data-cat="Breakfast" data-alt="no" data-search="cinnamon french toast sticks breakfast vegetarian wholewheat bread eggs low-fat milk ground cinnamon vanilla extract maple syrup">
+  <div class="photo " style="background:#E8601C"><span class="ph" style="color:#FFFFFF">Cinnamon French Toast Sticks</span><img src="https://live.staticflickr.com/2484/3926797535_33d8ef6785.jpg" alt="Cinnamon French Toast Sticks" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#E8601C">Breakfast</span>
+  <h3>Cinnamon French Toast Sticks</h3>
+  <p>Wholewheat bread and egg make this a breakfast with fibre and protein, not just sugar. The basket crisps the outside, so there&#39;s no butter in a pan to soak up.</p>
+  <span class="meta"><b>278 kcal</b> · 15 g protein · 13 min</span>
+</a><a class="card" href="dish/baked-eggs-in-tomato/index.html" data-cat="Breakfast" data-alt="yes" data-search="baked eggs in spiced tomato breakfast vegetarian gluten free canned chopped tomatoes red bell pepper onion olive oil ground cumin smoked paprika eggs fresh coriander salt">
+  <div class="photo " style="background:#E8601C"><span class="ph" style="color:#FFFFFF">Baked Eggs in Spiced Tomato</span><img src="https://live.staticflickr.com/2607/4228116293_61bf2426e2_b.jpg" alt="Baked Eggs in Spiced Tomato" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#E8601C">Breakfast · also without an air fryer</span>
+  <h3>Baked Eggs in Spiced Tomato</h3>
+  <p>A shakshuka-style breakfast with peppers, onion and tomatoes gives you two portions of vegetables before nine in the morning. The eggs bring the protein, and the spices bring the warmth.</p>
+  <span class="meta"><b>232 kcal</b> · 15 g protein · 24 min</span>
+</a><a class="card" href="dish/breakfast-potatoes-peppers/index.html" data-cat="Breakfast" data-alt="no" data-search="breakfast potatoes with peppers breakfast vegan gluten free potatoes red bell pepper onion olive oil smoked paprika garlic powder salt">
+  <div class="photo " style="background:#E8601C"><span class="ph" style="color:#FFFFFF">Breakfast Potatoes with Peppers</span><img src="https://live.staticflickr.com/6015/5998258795_a55dc57a4b_b.jpg" alt="Breakfast Potatoes with Peppers" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#E8601C">Breakfast</span>
+  <h3>Breakfast Potatoes with Peppers</h3>
+  <p>A diner-style breakfast potato with a fraction of the fat, because the basket does the crisping. Skin-on potatoes and peppers add fibre and vitamin C to your plate.</p>
+  <span class="meta"><b>199 kcal</b> · 4 g protein · 28 min</span>
+</a><a class="card" href="dish/honey-walnut-pears/index.html" data-cat="Desserts" data-alt="no" data-search="honey walnut pears desserts vegetarian gluten free pears honey ground cinnamon walnuts plain nonfat greek yogurt">
+  <div class="photo " style="background:#5E3AA8"><span class="ph" style="color:#FFFFFF">Honey Walnut Pears</span><img src="https://live.staticflickr.com/2051/2055489898_59bc5695a2_b.jpg" alt="Honey Walnut Pears" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#5E3AA8">Desserts</span>
+  <h3>Honey Walnut Pears</h3>
+  <p>Warm pears turn soft and jammy on their own, so a single teaspoon of honey each is plenty. Walnuts add crunch and a dose of omega-3 fats to a dessert that tastes far richer than it is.</p>
+  <span class="meta"><b>207 kcal</b> · 5 g protein · 17 min</span>
+</a><a class="card" href="dish/caramelised-pineapple/index.html" data-cat="Desserts" data-alt="no" data-search="caramelised pineapple with lime desserts vegan gluten free fresh pineapple honey lime juice grated lime zest chili flakes fresh mint">
+  <div class="photo " style="background:#5E3AA8"><span class="ph" style="color:#FFFFFF">Caramelised Pineapple with Lime</span><img src="https://live.staticflickr.com/3054/2495515229_14ff829951.jpg" alt="Caramelised Pineapple with Lime" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#5E3AA8">Desserts</span>
+  <h3>Caramelised Pineapple with Lime</h3>
+  <p>Pineapple&#39;s natural sugars caramelise in the hot basket, so you get a dessert full of vitamin C with almost nothing added. Lime and a pinch of chilli make it taste far more grown-up.</p>
+  <span class="meta"><b>84 kcal</b> · 1 g protein · 15 min</span>
+</a><a class="card" href="dish/dark-chocolate-bananas/index.html" data-cat="Desserts" data-alt="no" data-search="dark chocolate bananas desserts vegetarian gluten free bananas dark chocolate ground cinnamon walnuts">
+  <div class="photo " style="background:#5E3AA8"><span class="ph" style="color:#FFFFFF">Dark Chocolate Bananas</span><img src="https://live.staticflickr.com/3255/3927477870_6bd0b94f59_b.jpg" alt="Dark Chocolate Bananas" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#5E3AA8">Desserts</span>
+  <h3>Dark Chocolate Bananas</h3>
+  <p>Warm banana and melted dark chocolate feel like a treat, but the fruit does most of the sweetening. Dark chocolate at 70 percent or more brings flavour with far less sugar than milk chocolate.</p>
+  <span class="meta"><b>198 kcal</b> · 3 g protein · 9 min</span>
+</a><a class="card" href="dish/blueberry-oat-crumble/index.html" data-cat="Desserts" data-alt="no" data-search="blueberry oat crumble desserts vegetarian high fibre frozen blueberries cornstarch rolled oats plain flour butter brown sugar ground cinnamon">
+  <div class="photo " style="background:#5E3AA8"><span class="ph" style="color:#FFFFFF">Blueberry Oat Crumble</span><img src="https://live.staticflickr.com/4094/4826281661_8c1738195b_b.jpg" alt="Blueberry Oat Crumble" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#5E3AA8">Desserts</span>
+  <h3>Blueberry Oat Crumble</h3>
+  <p>Blueberries bring antioxidants and the oats bring fibre, so this crumble is pudding you can feel fine about. The topping uses a fraction of the butter and sugar of a classic recipe and still turns golden and crisp.</p>
+  <span class="meta"><b>208 kcal</b> · 3 g protein · 25 min</span>
+</a><a class="card" href="dish/peanut-butter-stuffed-dates/index.html" data-cat="Desserts" data-alt="no" data-search="peanut butter stuffed dates desserts vegetarian gluten free medjool dates smooth peanut butter dark chocolate sea salt">
+  <div class="photo " style="background:#5E3AA8"><span class="ph" style="color:#FFFFFF">Peanut Butter Stuffed Dates</span><img src="https://live.staticflickr.com/2858/10951641594_8c0d32a5e4_b.jpg" alt="Peanut Butter Stuffed Dates" loading="lazy" onerror="this.remove()"></div>
+  <span class="cat" style="color:#5E3AA8">Desserts</span>
+  <h3>Peanut Butter Stuffed Dates</h3>
+  <p>Medjool dates give you natural sweetness along with fibre and potassium, and peanut butter balances them with protein. Two warm dates hit the spot after dinner the way a chocolate bar does.</p>
+  <span class="meta"><b>203 kcal</b> · 3 g protein · 9 min</span>
+</a>
+    </div>
+    <p class="empty" id="empty" hidden>Nothing matches that yet. Try another dish or ingredient.</p>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <h2>How Subscribing Works</h2>
+    <div class="how-cols">
+      <div><h3>Browse for Free</h3><p>Every dish, photo and calorie count on this site is open to anyone. The full method sits behind a password.</p></div>
+      <div><h3>Subscribe on X</h3><p>Join the subscription on <a href="https://x.com/foodietechlab" rel="noopener">@foodietechlab</a>. The password goes out in a subscribers-only post, and it changes with each monthly drop.</p></div>
+      <div><h3>Cook and Keep</h3><p>Open any recipe, switch between grams and cups, tick off ingredients as you go, and email yourself a printable PDF.</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <span class="brand">Foodietechlab</span>
+      <p>Air fryer recipes with every calorie counted. New recipes go to subscribers on X each month.</p>
+      <p>Calories and macros are worked out from USDA FoodData (SR Legacy) for the exact ingredient weights listed.</p>
+    </div>
+    <div>
+      <p><a href="https://x.com/foodietechlab" rel="noopener">@foodietechlab on X</a></p>
+      <p><a href="credits/index.html">Photo credits</a> · Photos from <a href="https://www.pexels.com" rel="noopener">Pexels</a></p>
+    </div>
+  </div>
+</footer>
+<script src="static/library.js"></script>
+</body>
+</html>
